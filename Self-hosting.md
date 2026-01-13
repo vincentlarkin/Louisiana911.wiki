@@ -32,8 +32,6 @@ The SQLite DB is stored in the Docker volume `caddo911-data` at:
 
 ## Serving via Nginx (example: `vincentlarkin.com/caddo911/`)
 
-Yes — run the Docker containers on the NAS, and use Nginx as the public HTTPS front-end.
-
 Key points:
 - Nginx should terminate TLS (HTTPS)
 - Nginx should reverse-proxy the subpath `/caddo911/` to the app
