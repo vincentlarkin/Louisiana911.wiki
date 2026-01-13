@@ -1,3 +1,5 @@
-# Caddo 911 Live Feed
+# Wiki
 
-- [Self-hosting (NAS / Docker)](Self-hosting)
+- [Behavior](Behavior.md)
+- [Scraping](Scraping.md)
+
